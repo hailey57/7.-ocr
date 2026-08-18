@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>손글씨 숫자 인식</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>손글씨 숫자 인식</h1>
+    <canvas id="canvas" width="280" height="280"></canvas>
+    <p id="result">숫자를 그리고 [인식] 버튼을 누르세요</p>
+    <div class="buttons">
+      <button id="predictBtn">인식</button>
+      <button id="clearBtn">지우기</button>
+    </div>
+    <p id="status" class="status">모델 불러오는 중...</p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.19.2/dist/ort.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

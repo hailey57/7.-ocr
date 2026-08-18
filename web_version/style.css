@@ -1,0 +1,72 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f2f2f2;
+  font-family: "Segoe UI", "맑은 고딕", sans-serif;
+}
+
+.card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+h1 {
+  font-size: 20px;
+  margin: 0 0 16px;
+}
+
+canvas {
+  border: 2px solid #333;
+  border-radius: 4px;
+  background: #fff;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+#result {
+  font-size: 18px;
+  font-weight: bold;
+  min-height: 3em;
+  white-space: pre-line;
+  margin: 12px 0;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+button {
+  padding: 8px 20px;
+  font-size: 15px;
+  border: 1px solid #999;
+  border-radius: 6px;
+  background: #f7f7f7;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ececec;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.status {
+  font-size: 12px;
+  color: #888;
+  margin: 12px 0 0;
+}
